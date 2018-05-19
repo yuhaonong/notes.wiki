@@ -7,3 +7,5 @@ Welcome to the notes wiki!
 2. Git中的工作区(Working Directory)、暂存区(stage)和历史记录区(history)
 
 ![Git中的工作区(Working Directory)、暂存区(stage)和历史记录区(history)](https://images2015.cnblogs.com/blog/615450/201701/615450-20170117230845671-1342846017.jpg)
+
+3. [staging area工作原理](https://blog.csdn.net/hughgilbert/article/details/70473348)
