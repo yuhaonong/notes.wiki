@@ -1,14 +1,14 @@
 Welcome to the notes wiki!
 # git notes
-1. git和 svn不同，仅仅跟踪文件的变动，不跟踪目录
+### git和svn不同，仅仅跟踪文件的变动，不跟踪目录
 
 > [Currently the design of the Git index (staging area) only permits files to be listed, and nobody competent enough to make the change to allow empty directories has cared enough about this situation to remedy it.](https://git.wiki.kernel.org/index.php/Git_FAQ#Can_I_add_empty_directories.3F)
 
-2. Git中的工作区(Working Directory)、暂存区(stage)和历史记录区(history)
+### Git中的工作区(Working Directory)、暂存区(stage)和历史记录区(history)
 
 > ![Git中的工作区(Working Directory)、暂存区(stage)和历史记录区(history)](https://images2015.cnblogs.com/blog/615450/201701/615450-20170117230845671-1342846017.jpg)
 
-3. [staging area工作原理](https://blog.csdn.net/hughgilbert/article/details/70473348)
+### [staging area工作原理](https://blog.csdn.net/hughgilbert/article/details/70473348)
 > Stage 赋予 Git 更多灵活性。stage 就是这么精彩的玩意，以下看起来比较束手无策的场景，只要理解 stage,用好相应命令，都能轻易解决：
 > * 修改了4个文件，在不放弃任何修改的情况下，其中一个文件不想提交，如何操作？（没add : git add 已经add: git reset –soft ）
 > * 修改到一半的文件，突然间不需要或者放弃修改了，怎么恢复未修改前文件？ (git checkout)
@@ -33,3 +33,6 @@ github 2008年的blog中，也提到，容易引起混淆：https://github.com/b
 > 4. reset 和 checkout的区别当文件加入了 stage 区以后，如果要从stage删除，则使用 reset,此时工作区的文件不做任何修改，比如：git reset hello.py这个命令就是 git stage hello.py 的反操作。当文件加入了 stage 区以后，后来又做了一些修改，这时发现后面的修改有问题，想回退到stage的状态，使用 checkout 命令：git checkout hello.py
 > 5. 可以使用 git commit -a 命令，跳过 git stage 这个命令，直接递交
 > 6. 最佳实践：做了阶段性修改，但是还不能做一次递交，这时先 git stage 一下如果有问题，可以随时 checkout 回退递交之前，使用 git status，git diff HEAD 仔细查看是否需要的递交git commit -a ，保证递交了所有内容
+
+### git merge vs git rebase
+https://blog.csdn.net/wh_19910525/article/details/7554489
