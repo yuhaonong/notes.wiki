@@ -1,5 +1,8 @@
 Welcome to the notes wiki!
 # git notes
+
+book推荐：https://git-scm.com/book/zh/v2
+
 ### git和svn不同，仅仅跟踪文件的变动，不跟踪目录
 
 > [Currently the design of the Git index (staging area) only permits files to be listed, and nobody competent enough to make the change to allow empty directories has cared enough about this situation to remedy it.](https://git.wiki.kernel.org/index.php/Git_FAQ#Can_I_add_empty_directories.3F)
