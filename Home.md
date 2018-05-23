@@ -36,3 +36,5 @@ github 2008年的blog中，也提到，容易引起混淆：https://github.com/b
 
 ### git merge vs git rebase
 https://blog.csdn.net/wh_19910525/article/details/7554489
+
+### [Git 内部原理 - Git 对象](https://git-scm.com/book/zh/v1/Git-%E5%86%85%E9%83%A8%E5%8E%9F%E7%90%86-Git-%E5%AF%B9%E8%B1%A1)
