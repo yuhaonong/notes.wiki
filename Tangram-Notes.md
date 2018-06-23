@@ -38,5 +38,7 @@ Cons: 通用性和灵活性下降，动态性影响<br>
 基于VLayout(Android)和LazyScroll(ios)基础组件，通过一个双索引可见区域组件发现算法，实现了跨父节点组件的高效回收和利用。<br>
 
 ## References
+
 [GitHub: tangram-android](https://github.com/alibaba/tangram-android)
+
 [TAC——新的服务端开发模式尝试](http://pingguohe.net/2018/05/24/micro-service-tac.html)
