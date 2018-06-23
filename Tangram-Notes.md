@@ -1,6 +1,8 @@
-# Tangram
+# [Tangram](http://tangram.pingguohe.net)
+
 天猫无线团队开源Native（ios & Android）的界面开发框架。<br>
 Native SDK + GUI操作台 + 后端逻辑容器 + 组件库。<br>
+
 
 ## 从业务的角度审视技术方案
 1. 临时性业务：H5
@@ -34,3 +36,5 @@ Cons: 通用性和灵活性下降，动态性影响<br>
 在视图渲染之前，把大量的计算工作中VM中完成，并缓存中VM组成的树形结构里。<br>
 #### 组件回收复用
 基于VLayout(Android)和LazyScroll(ios)基础组件，通过一个双索引可见区域组件发现算法，实现了跨父节点组件的高效回收和利用。<br>
+
+[GitHub: tangram-android](https://github.com/alibaba/tangram-android)
