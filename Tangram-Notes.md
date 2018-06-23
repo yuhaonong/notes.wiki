@@ -6,7 +6,7 @@ Native SDK + GUI操作台 + 后端逻辑容器 + 组件库。<br>
 
 ## 从业务的角度审视技术方案
 1. 临时性业务：H5
-2. 常规性业务：Tangram，粗力度组件化 + 灵活布局容器
+2. 常规性业务：**Tangram，粗力度组件化 + 灵活布局容器**
 3. 基础业务：性能和稳定性要求极高
 
 ## 特性和重点
@@ -14,7 +14,7 @@ Native SDK + GUI操作台 + 后端逻辑容器 + 组件库。<br>
 通过 VirtualView，支持自定义 XML 动态创建组件视图；<br>
 流式布局、瀑布流布局、吸顶、浮标、轮播、内置布局可适应大多数场景；<br>
 开放的API，易于拓展自己的布局和解析器；<br>
-配套的后端微服务设施TAC，灵活构建 Tangram 业务所需的数据。<br>
+配套的后端微服务设施TAC(基于java的微服务容器)，灵活构建 Tangram 业务所需的数据。<br>
 
 #### 粗粒度组件
 Pros：使用成本低、性能高<br>
@@ -37,4 +37,6 @@ Cons: 通用性和灵活性下降，动态性影响<br>
 #### 组件回收复用
 基于VLayout(Android)和LazyScroll(ios)基础组件，通过一个双索引可见区域组件发现算法，实现了跨父节点组件的高效回收和利用。<br>
 
+## References
 [GitHub: tangram-android](https://github.com/alibaba/tangram-android)
+[TAC——新的服务端开发模式尝试](http://pingguohe.net/2018/05/24/micro-service-tac.html)
