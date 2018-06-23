@@ -39,6 +39,5 @@ Cons: 通用性和灵活性下降，动态性影响<br>
 
 ## References
 
-[GitHub: tangram-android](https://github.com/alibaba/tangram-android)
-
-[TAC——新的服务端开发模式尝试](http://pingguohe.net/2018/05/24/micro-service-tac.html)
+[GitHub: tangram-android](https://github.com/alibaba/tangram-android)<br>
+[TAC——新的服务端开发模式尝试](http://pingguohe.net/2018/05/24/micro-service-tac.html)<br>
