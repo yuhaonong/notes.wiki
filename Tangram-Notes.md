@@ -37,7 +37,26 @@ Cons: 通用性和灵活性下降，动态性影响<br>
 #### 组件回收复用
 基于VLayout(Android)和LazyScroll(ios)基础组件，通过一个双索引可见区域组件发现算法，实现了跨父节点组件的高效回收和利用。<br>
 
-## References
+
+# [Tangram 2.0](http://pingguohe.net/2017/12/07/Tangram-2.html) 
+
+## 动态更新界面视图：模板化描述视图
+模板与数据分离，将动态下发的模板和数据在端上绑定渲染
+
+## 提升性能
+1. **结构扁平化**：减少视图层级和个数
+2. **减少主线程计算量**：布局渲染流程异步化
+3. **减少内存消耗**：回收和复用组件
+
+## 新的组件方案：[VirtualView](https://github.com/alibaba/Virtualview-Android)
+
+1. 以一种**虚拟化开发基础组件**的技术，使用方只要按照指定协议实现一个基础组件的尺寸计算、绘制逻辑、布局逻辑，即能实现在宿主容器的 canvas里实现直接绘制UI内容，让最终渲染出来的视图结构呈现扁平化，提升组件渲染性能。同时为了解决虚拟化View带来的原生View的能力损失的问题，它支持加载和渲染原生基础组件，两者组合产生合力，既能减少开销，又能满足特殊场景下的业务需求。
+
+2.内置实现了一系列基础组件，可以让使用方直接上手尝试；而搭建业务组件的方式采用XML模板来编写，配套XML模板更新sdk，这使得业务组件动态更新成为了可能。XML模板里还支持写数据绑定的表达式，在样式动态化、数据动态化的场景下能非常方便地实现业务需求。
+
+3.XML 模板里涉及到的基础节点、属性、字符串资源等都被提前编译成二进制资源，客户端加载通过加载编译后的模板数据来创建视图。
+
+# References
 
 [GitHub: Tangram-Android](https://github.com/alibaba/tangram-android)<br>
 [GitHub: VirtualView-Android](https://github.com/alibaba/Virtualview-Android)<br>
